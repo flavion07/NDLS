@@ -1,0 +1,21 @@
+{
+  "name": "desktop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix ../backend run dev\" \"npm --prefix ../frontend run dev\" \"wait-on http://localhost:5173 http://localhost:4000 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "start": "cross-env NODE_ENV=production electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^41.1.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "wait-on": "^9.0.4"
+  }
+}
